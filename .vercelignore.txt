@@ -1,0 +1,20 @@
+# Vercel ignore file - Specifies files/folders to exclude from deployment
+
+.git
+.gitignore
+node_modules
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+.env.*.local
+*.md
+DEPLOYMENT.md
+CHECKLIST.md
+.DS_Store
+Thumbs.db
+*.psd
+*.ai
+.idea
+.vscode
+*.log

@@ -1,0 +1,25 @@
+{
+  "name": "mike-industries-portfolio",
+  "version": "1.0.0",
+  "description": "Premium joint portfolio for NikBuilds, DesignoTech Studio, and Engine Tunes",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "deploy": "vercel --prod",
+    "vercel": "vercel"
+  },
+  "keywords": [
+    "portfolio",
+    "web-design",
+    "hosting",
+    "graphic-design",
+    "3d-design",
+    "mechanical-design"
+  ],
+  "author": "Mike Industries",
+  "license": "proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/MikeIndustriesPortfolio.git"
+  }
+}
